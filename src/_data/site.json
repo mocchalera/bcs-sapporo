@@ -1,0 +1,25 @@
+{
+  "name": "ボイラーセンターサービス",
+  "description": "札幌市と周辺エリア（北広島市・江別市・石狩市・恵庭市・当別町など）の暖房・ボイラー修理",
+  "phone": "011-854-2131",
+  "hours": "9:00〜18:00",
+  "holidays": "年中無休",
+  "email": "bcs.sapporo@gmail.com",
+  "zip": "〒062-0052",
+  "address": "北海道札幌市豊平区月寒東2条6丁目11-13",
+  "representative": "山田幸雄",
+  "areas": ["札幌市", "北広島市", "江別市", "石狩市", "恵庭市", "当別町"],
+  "ga4": "GT-WV3LK3J",
+  "url": "https://bcs-sapporo.com",
+  "nav": [
+    {"label": "ホーム", "url": "/"},
+    {"label": "サービス案内", "url": "/service/", "children": [
+      {"label": "給湯ボイラー", "url": "/service/hot-water-boiler/"},
+      {"label": "暖房ボイラー", "url": "/service/heating-boiler/"},
+      {"label": "ストーブ", "url": "/service/stove/"}
+    ]},
+    {"label": "会社案内", "url": "/company/"},
+    {"label": "故障対応・よくあるご質問", "url": "/faq/"},
+    {"label": "お問い合わせ", "url": "/contact/"}
+  ]
+}

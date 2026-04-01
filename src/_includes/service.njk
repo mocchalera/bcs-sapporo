@@ -1,0 +1,20 @@
+---
+layout: base.njk
+---
+<section class="page-header">
+  <div class="container">
+    <h1>{{ title }}</h1>
+  </div>
+</section>
+<section class="page-content service-detail">
+  <div class="container">
+    {{ content | safe }}
+  </div>
+</section>
+<section class="cta-section">
+  <div class="container">
+    <p>ご不明な点やお見積りのご依頼は、お気軽にお電話ください。</p>
+    <a href="tel:{{ site.phone }}" class="btn btn-cta">{{ site.phone }}</a>
+    <p class="cta-hours">営業時間: {{ site.hours }}（{{ site.holidays }}）</p>
+  </div>
+</section>
